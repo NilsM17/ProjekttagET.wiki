@@ -1,5 +1,5 @@
-Welcome to the ProjekttagET wiki!
+Willkommen auf der Wikiseite unseres ET-Projekt!
 
-## Über das Projekte
+## Über das Projekt
 
-In diesem Projekt bauen wir ein deskromba mit ein esp32
+In diesem Projekt bauen wir ein Desk Roomba mit einem Esp32
