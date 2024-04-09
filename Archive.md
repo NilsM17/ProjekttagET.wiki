@@ -1,6 +1,6 @@
 ## Übersicht
 
-Auf dieser Seite wird der Projektstand dokumentiert
+Auf dieser Seite wird der Projektstand dokumentiert.
 
 ## Projekt stand 09.04.2024
 
