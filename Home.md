@@ -1,3 +1,3 @@
 Welcome to the ProjekttagET wiki!
 
-## über das Projekte
+## Über das Projekte
